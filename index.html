@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>7 Meses Juntos 💖</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to bottom, #ffe4ec, #fff);
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    header {
+      background: linear-gradient(to right, #f06292, #f8bbd0);
+      padding: 20px;
+      text-align: center;
+      color: white;
+      width: 100%;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      margin: 5px 0 0;
+      font-style: italic;
+    }
+    main {
+      max-width: 1000px;
+      width: 90%;
+      margin: 30px auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 30px;
+    }
+    .slideshow {
+      position: relative;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .slideshow img {
+      width: 100%;
+      max-height: 75vh; /* Imagen grande más larga */
+      height: 75vh;
+      border-radius: 15px;
+      border: 5px solid #f8bbd0;
+      object-fit: cover;
+      transition: opacity 0.5s ease-in-out;
+    }
+    .controls {
+      margin-top: 10px;
+      display: flex;
+      gap: 20px;
+    }
+    .controls button {
+      background: #f48fb1;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 50px;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .controls button:hover {
+      background: #ec407a;
+    }
+    .thumbnails {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+      gap: 10px;
+      margin-top: 20px;
+      width: 100%;
+    }
+    .thumbnails img {
+      width: 100%;
+      height: 80px;
+      object-fit: cover;
+      border-radius: 10px;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: 0.3s;
+    }
+    .thumbnails img.active {
+      border: 2px solid #ec407a;
+      transform: scale(1.05);
+    }
+    footer {
+      margin: 40px 0 20px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #777;
+    }
+
+    /* Bloque romántico de dedicatoria */
+    .dedicatoria {
+      margin: 40px auto;
+      max-width: 800px;
+      background: #fff0f6;
+      padding: 25px;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      font-size: 1.2rem;
+      line-height: 1.8;
+      color: #6b1241;
+      position: relative;
+      text-align: center;
+    }
+    .dedicatoria::before, .dedicatoria::after {
+      content: "💞";
+      font-size: 1.5rem;
+      position: absolute;
+      color: #ff69b4;
+    }
+    .dedicatoria::before {
+      top: -15px;
+      left: -10px;
+    }
+    .dedicatoria::after {
+      bottom: -15px;
+      right: -10px;
+    }
+    @media (max-width: 768px) {
+  header h1 {
+    font-size: 1.8rem;
+  }
+  header p {
+    font-size: 1rem;
+  }
+  .slideshow img {
+    height: auto;      
+    max-height: 50vh;  
+  }
+  .controls button {
+    padding: 8px 15px;
+    font-size: 0.9rem;
+  }
+  .thumbnails {
+    grid-template-columns: repeat(auto-fill, minmax(70px, 1fr));
+  }
+  .thumbnails img {
+    height: 60px;
+  }
+  .dedicatoria {
+    font-size: 1rem;
+    padding: 15px;
+    line-height: 1.6;
+  }
+}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>💖 7 Meses Juntos 💖</h1>
+    <p>Cada foto, un recuerdo de nuestro amor ✨</p>
+  </header>
+
+  <main>
+    
+    <section class="slideshow">
+      <img id="mainImage" src="img/img1.jpg" alt="Foto de amor">
+      <div class="controls">
+        <button onclick="prevImage()">⬅️ Anterior</button>
+        <button onclick="nextImage()">Siguiente ➡️</button>
+      </div>
+      <div class="thumbnails" id="thumbnails"></div>
+    </section>
+
+    
+    <section class="dedicatoria">
+
+Amor mío 😍💞… hoy celebramos 7 meses de novios ❤‍🩹, y todavía me cuesta creer que la vida me regaló a alguien tan increíble como tú 😻❤.</br></br> Han sido 7 meses que se sienten como un suspiro y al mismo tiempo como toda una vida a tu lado 💖👩‍❤‍👨.
+
+Me acuerdo de ese primer día, de cómo todo empezó casi sin querer, y ahora cada instante contigo es mi tesoro más grande 😘🥰. </br></br>Porque contigo todo es distinto: tus abrazos son mi refugio 💕, tus palabras mi alegría 💝, tus miradas mi calma 💘.
+
+Gracias, amor, por estos meses tan hermosos… por tu paciencia, por tu risa que me enamora cada día, por hacerme sentir suficiente y por enseñarme lo que es amar de verdad ♾. Gracias por quedarte, por elegirme y por hacer que hasta lo más simple tenga sentido cuando estoy contigo 💖.
+
+</br></br>No somos perfectos, lo sé, pero no cambiaría nada porque contigo hasta las diferencias se vuelven un puente para acercarnos más 😘. Quiero seguir sumando meses, años y toda una vida a tu lado 🥰💕. Quiero despertar contigo, cuidarte, soñar juntos y compartir cada capítulo que nos falta escribir 💝👩‍❤‍👨.
+
+Amor mío, te amo como nunca pensé amar 😍. </br></br>Te amo con mis luces y mis sombras, con mis aciertos y mis errores ❤‍🩹. Te amo con un amor único, sincero y profundo 💞💘. Y si el universo me diera la oportunidad de elegir de nuevo, siempre serías tú… sin dudas, sin pausas, sin final ♾❤.
+
+</br></br>Felices 7 meses, mi vida 💖.
+</br></br>De este chico que no deja de amarte ni un segundo 😘🥰💕💝💘👩‍❤‍👨❤‍🩹😻💞
+      ¡Por muchos meses más de amor, complicidad y felicidad a tu lado! 💕🌹💫
+    </section>
+  </main>
+
+  <footer>
+    <p>Con todo mi amor para ti 💝</p>
+  </footer>
+
+  <script>
+    const images = [ "img/img1.jpg", "img/img2.jpg", "img/img3.jpg", "img/img4.jpg", "img/img5.jpg", "img/img6.jpg", "img/img7.jpg", "img/img8.jpg", "img/img9.jpg", "img/img10.jpg", "img/img11.jpg", "img/img12.jpg", "img/img13.jpg", "img/img14.jpg", "img/img15.jpg", "img/img16.jpg", "img/img17.jpg", "img/img18.jpg", "img/img19.jpg", "img/img20.jpg" ];
+    let index = 0;
+    const mainImage = document.getElementById("mainImage");
+    const thumbnails = document.getElementById("thumbnails");
+
+    function showImage(i) {
+      index = i;
+      mainImage.src = images[index];
+      document.querySelectorAll(".thumbnails img").forEach((img, j) => {
+        img.classList.toggle("active", j === index);
+      });
+    }
+
+    function prevImage() {
+      index = (index - 1 + images.length) % images.length;
+      showImage(index);
+    }
+
+    function nextImage() {
+      index = (index + 1) % images.length;
+      showImage(index);
+    }
+
+    images.forEach((src, i) => {
+      const img = document.createElement("img");
+      img.src = src;
+      img.onclick = () => showImage(i);
+      if (i === 0) img.classList.add("active");
+      thumbnails.appendChild(img);
+    });
+  </script>
+</body>
+</html>
